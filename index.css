@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --cbk-admin-structural: #070B75;
+    --cbk-admin-primary: #1C22CF;
+    --cbk-admin-primary-hover: #161BB0;
+    --cbk-admin-bg: #F7F8FC;
+    --cbk-admin-bg-secondary: #EEF1F8;
+    --cbk-admin-card: #FFFFFF;
+    --cbk-admin-card-border: #E2E6F0;
+    --cbk-admin-border: #D9DEEA;
+    --cbk-admin-table-header: #F3F5FA;
+    --cbk-admin-text: #1F2937;
+    --cbk-admin-muted: #6B7280;
+    --cbk-admin-nav-text: #DDE2FF;
+    --cbk-admin-nav-icon: #BFC7FF;
+    --cbk-status-success: #16A34A;
+    --cbk-status-warning: #D97706;
+    --cbk-status-error: #DC2626;
+    --cbk-status-info: #2563EB;
+  }
+
+  body {
+    @apply bg-[#F7F8FC] text-[#1F2937] antialiased;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+@layer components {
+  .cbk-select {
+    @apply appearance-none bg-[#FFFFFF] border border-[#D9DEEA] rounded-lg text-[#1F2937] pr-9 max-w-full min-w-0 transition-colors cursor-pointer hover:border-[#B4BED4] focus:outline-none focus:border-[#1C22CF] focus:ring-2 focus:ring-[#1C22CF]/25 disabled:bg-[#EEF1F8] disabled:text-[#6B7280] disabled:cursor-not-allowed;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23070B75' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.65rem center;
+    background-size: 0.95rem 0.95rem;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

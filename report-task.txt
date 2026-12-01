@@ -1,0 +1,6 @@
+projectKey=CubiBook
+serverUrl=http://localhost:9000
+serverVersion=26.9.0.129388
+dashboardUrl=http://localhost:9000/dashboard?id=CubiBook
+ceTaskId=84d57eb9-f48d-434c-a703-dfa81eeb4cd2
+ceTaskUrl=http://localhost:9000/api/ce/task?id=84d57eb9-f48d-434c-a703-dfa81eeb4cd2
